@@ -1,0 +1,131 @@
+/* General page styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom right, #ffd6c2, #ffb199, #2b2b2b);
+    color: #ea9eb7;
+}
+
+/* Navigation */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: rgba(223, 48, 48, 0.4);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #f5b0c9;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 18px;
+}
+
+nav a:hover,
+nav .active {
+    color: #d68b65;
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 50px;
+    align-items: center;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 45px;
+    margin: 0;
+}
+
+.hero-text span {
+    color: #e79999;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #b97171;
+    padding: 10px 20px;
+    border-radius: 6px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #dfbbbb;
+}
+
+/* Hero Image */
+.hero-img img {
+    width: 300px;
+    height: auto;
+    border-radius: 12px;
+    border: 3px solid white;
+}
+
+/* About Page */
+.about-section {
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.about-section h1 {
+    font-size: 40px;
+}
+
+.about-img {
+    width: 250px;
+    border-radius: 12px;
+    margin-top: 20px;
+    border: 3px solid #934547;
+}
+
+.projects {
+    list-style: square;
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Image Grid (3 pictures) */
+.image-grid {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.image-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #b8abab;
+}
+
+/* Contact Links */
+a {
+    color: #cfa188;
+}
+
+a:hover {
+    color: #f49b9b;
+}
